@@ -36,8 +36,10 @@ def main():
         left={i for i,n in need.items() if n not in result}
         if not left: break
         text=open(f'{src}/sites/{site}/{site}.channels.xml',encoding='utf-8').read()
-        lines=[l for l in re.findall(r'<channel [^>]*>.*?</channel>',text,flags=re.S)
-               if base(re.search(r'xmltv_id="([^"]+)"',l).group(1)) in left]
+        lines=[]
+        for l in re.findall(r'<channel [^>]*>.*?</channel>',text,flags=re.S):
+            found=re.search(r'xmltv_id="([^"]+)"',l)
+            if found and base(found.group(1)) in left: lines.append(l)
         if not lines: continue
         chan=f'work/{site}.channels.xml'; out=f'work/{site}.xml'
         open(chan,'w',encoding='utf-8').write('<?xml version="1.0" encoding="UTF-8"?>\n<channels>\n'+'\n'.join(lines)+'\n</channels>\n')
@@ -55,7 +57,7 @@ def main():
         for p in tree.getroot().findall('programme'):
             ident=base(p.get('channel',''))
             name=need.get(ident)
-            if not name or name in cfg and False: continue
+            if not name: continue
             start=parse_time(p.get('start')); stop=parse_time(p.get('stop'))
             title=(p.findtext('title') or '').strip()
             if start is None or stop is None or not title or stop<=now-3600 or start>=now+40*3600: continue
