@@ -1,0 +1,1212 @@
+{
+ "note": "Uygulamadaki kanal adlari ve zaten bilinen kaynaklari. guncelle.py bunu kullanir.",
+ "channels": {
+  "24 TV": [
+   "https://turkmedya-live.ercdn.net/tv24/tv24.m3u8",
+   "https://kanal24-live.lg.mncdn.com/kanal24_turkmedya/live.m3u8",
+   "https://mn-nl.mncdn.com/kanal24/smil:kanal24.smil/playlist.m3u8",
+   "https://tv.ensonhaber.com/tv24/tv24.m3u8",
+   "https://tv.ensonhaber.com/tv24/tv24_1080p.m3u8",
+   "https://tv.ensonhaber.com/tv24/tv24_720p.m3u8",
+   "https://kanal24-live.lg.mncdn.com/kanal24_turkmedya/live_360p500000kbps/index.m3u8",
+   "https://kanal24-live.lg.mncdn.com/kanal24_turkmedya/live_480p1250000kbps/index.m3u8",
+   "https://kanal24-live.lg.mncdn.com/kanal24_turkmedya/live_1080p3000000kbps/index.m3u8",
+   "https://tv.ensonhaber.com/tv24/tv24_360p.m3u8"
+  ],
+  "360 [Not 24/7]": [
+   "https://turkmedya-live.ercdn.net/tv360/tv360.m3u8",
+   "https://360tv-live.lg.mncdn.com/tv360_turkmedya/live.m3u8",
+   "https://360tv-live.lg.mncdn.com/tv360_turkmedya/live_1080p3000000kbps/index.m3u8",
+   "https://360tv-live.lg.mncdn.com/tv360_turkmedya/live_480p1250000kbps/index.m3u8",
+   "https://360tv-live.lg.mncdn.com/tv360_turkmedya/live_360p500000kbps/index.m3u8"
+  ],
+  "A2TV": [
+   "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv.m3u8",
+   "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv_480p.m3u8",
+   "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv_360p.m3u8",
+   "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv_720p.m3u8",
+   "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv_1080p.m3u8"
+  ],
+  "A Haber": [
+   "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8",
+   "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_360p.m3u8",
+   "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_720p.m3u8",
+   "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_480p.m3u8",
+   "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_1080p.m3u8"
+  ],
+  "Akit TV": [
+   "https://yayin2.canlitv.fun/live/akittv.stream/playlist.m3u8?hash=26d1f57f114e0d675b5baf70abb845a1",
+   "https://yayin2.canlitv.fun/live/akittv.stream/playlist.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435"
+  ],
+  "Aksu TV": [
+   "https://live.artidijitalmedya.com/artidijital_aksutv/aksutv/playlist.m3u8",
+   "https://live.artidijitalmedya.com/artidijital_aksutv/aksutv/chunks.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435"
+  ],
+  "Alanya Posta TV": [
+   "https://postatv.cdn-yayin.tr/postatv/index.m3u8"
+  ],
+  "Almahriah TV": [
+   "https://starmenajo.com/hls/almahriah/index.m3u8"
+  ],
+  "Altas TV": [
+   "https://edge1.socialsmart.tv/altastv/bant1/playlist.m3u8",
+   "https://edge1.taksimbilisim.com/altastv/bant1/playlist.m3u8",
+   "https://edge1.taksimbilisim.com/altastv/bant1/chunks.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435"
+  ],
+  "Altın Asır Tv": [
+   "https://alpha.tv.online.tm/hls/ch001_720/index.m3u8"
+  ],
+  "Amasya Art Tv": [
+   "https://yayin1.canlitv.fun/canlitv/arttv.stream/playlist.m3u8?hash=26d1f57f114e0d675b5baf70abb845a1",
+   "https://yayin1.canlitv.fun/canlitv/arttv.stream/playlist.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435"
+  ],
+  "Anadolu Net TV": [
+   "https://live.artidijitalmedya.com/artidijital_anadolunet/anadolunet/playlist.m3u8",
+   "https://live.artidijitalmedya.com/artidijital_anadolunet/anadolunet/chunks.m3u8"
+  ],
+  "ANT1 Cyprus": [
+   "https://l2.cloudskep.com/ant1cm2/abr/playlist.m3u8"
+  ],
+  "A Para": [
+   "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/apara/apara.m3u8",
+   "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/apara/apara_1080p.m3u8",
+   "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/apara/apara_720p.m3u8",
+   "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/apara/apara_480p.m3u8",
+   "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/apara/apara_360p.m3u8"
+  ],
+  "Aras TV": [
+   "https://2.rtmp.org/tv217/yayin.stream/playlist.m3u8"
+  ],
+  "ARB 24 TV": [
+   "https://yayin2.canlitv.fun/live/arb24.stream/playlist.m3u8?hash=26d1f57f114e0d675b5baf70abb845a1",
+   "https://yayin2.canlitv.fun/live/arb24.stream/playlist.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435"
+  ],
+  "ARB Güneş TV": [
+   "https://yayin2.canlitv.fun/live/arbgunes.stream/playlist.m3u8?hash=26d1f57f114e0d675b5baf70abb845a1",
+   "https://yayin2.canlitv.fun/live/arbgunes.stream/playlist.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435"
+  ],
+  "ARB TV": [
+   "https://yayin2.canlitv.fun/live/arb.stream/playlist.m3u8?hash=26d1f57f114e0d675b5baf70abb845a1",
+   "https://yayin2.canlitv.fun/live/arb.stream/playlist.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435"
+  ],
+  "Askabat TV": [
+   "https://alpha.tv.online.tm/hls/ch006_720/index.m3u8"
+  ],
+  "A Spor": [
+   "https://www.canlitv.me/live/asporcanli",
+   "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8"
+  ],
+  "As Tv": [
+   "https://live.artidijitalmedya.com/artidijital_astv/astv/playlist.m3u8",
+   "https://live.artidijitalmedya.com/artidijital_astv/astv/chunks.m3u8"
+  ],
+  "ATV": [
+   "https://trkvz-live.daioncdn.net/atv/atv.m3u8",
+   "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv.m3u8",
+   "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_360p.m3u8",
+   "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8",
+   "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_720p.m3u8",
+   "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_480p.m3u8"
+  ],
+  "ATV Alanya": [
+   "https://cdn-alanyatv.yayin.com.tr/alanyatv/alanyatv/playlist.m3u8"
+  ],
+  "Atv Azad TV": [
+   "https://lives.atv.az:5443/ATV_TV_STREAM/streams/atvcanli.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435"
+  ],
+  "Ayaz TV": [
+   "https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/main.m3u8"
+  ],
+  "Az Star TV": [
+   "https://live.livestreamtv.ca/azstar/amlst:azstar/tracks-v1a1/mono.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435"
+  ],
+  "Az TV": [
+   "https://yayin2.canlitv.fun/live/aztv.stream/playlist.m3u8?hash=26d1f57f114e0d675b5baf70abb845a1",
+   "https://yayin2.canlitv.fun/live/aztv.stream/playlist.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435"
+  ],
+  "Bakü TV": [
+   "https://rtmp.baku.tv/hls/bakutv.m3u8"
+  ],
+  "Bengütürk": [
+   "https://tv.ensonhaber.com/benguturk/benguturk.m3u8",
+   "https://ensonhaber-live.ercdn.net/benguturk/benguturk.m3u8",
+   "https://tv.ensonhaber.com/benguturk/benguturk_720p.m3u8",
+   "https://tv.ensonhaber.com/benguturk/benguturk_480p.m3u8",
+   "https://tv.ensonhaber.com/benguturk/benguturk_360p.m3u8",
+   "https://ensonhaber-live.ercdn.net/benguturk/benguturk_720p.m3u8",
+   "https://ensonhaber-live.ercdn.net/benguturk/benguturk_480p.m3u8",
+   "https://ensonhaber-live.ercdn.net/benguturk/benguturk_360p.m3u8"
+  ],
+  "Beyaz TV": [
+   "https://mn-nl.mncdn.com/blutv_beyaztv2/live.m3u8",
+   "https://beyaztv-live.daioncdn.net/beyaztv/beyaztv_1080p.m3u8",
+   "https://beyaztv-live.daioncdn.net/beyaztv/beyaztv.m3u8"
+  ],
+  "Bi Kanal": [
+   "https://bikanal-live.ercdn.net/bikanal/bikanal.m3u8",
+   "https://bikanal-live.ercdn.net/bikanal/bikanal_1080p.m3u8",
+   "https://bikanal-live.ercdn.net/bikanal/bikanal_720p.m3u8",
+   "https://bikanal-live.ercdn.net/bikanal/bikanal_360p.m3u8"
+  ],
+  "Bloomberg HT": [
+   "https://mumbai-edge.smartplaytv.in/BloombergHT/index.m3u8",
+   "https://ensonhaber-live.ercdn.net/bloomberght/bloomberght.m3u8",
+   "https://ciner.daioncdn.net/bloomberght/bloomberght.m3u8",
+   "https://tv.ensonhaber.com/bloomberght/bloomberght.m3u8",
+   "https://ensonhaber-live.ercdn.net/bloomberght/bloomberght_1080p.m3u8",
+   "https://ensonhaber-live.ercdn.net/bloomberght/bloomberght_360p.m3u8",
+   "https://ensonhaber-live.ercdn.net/bloomberght/bloomberght_480p.m3u8",
+   "https://tv.ensonhaber.com/bloomberght/bloomberght_720p.m3u8",
+   "https://tv.ensonhaber.com/bloomberght/bloomberght_1080p.m3u8",
+   "https://ensonhaber-live.ercdn.net/bloomberght/bloomberght_720p.m3u8",
+   "https://tv.ensonhaber.com/bloomberght/bloomberght_480p.m3u8",
+   "https://tv.ensonhaber.com/bloomberght/bloomberght_360p.m3u8"
+  ],
+  "Bodrum Kent TV": [
+   "https://edge2.taksimbilisim.com/bodrumkenttv/bant1/playlist.m3u8",
+   "https://edge2.taksimbilisim.com/bodrumkenttv/bant1/chunks.m3u8"
+  ],
+  "BRT 1": [
+   "https://edge.kuzeykibrissmart.tv/brt1hd/bant1/chunks.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435"
+  ],
+  "BRT 2": [
+   "https://edge.kuzeykibrissmart.tv/brt2hd/bant1/chunks.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435"
+  ],
+  "BRTV": [
+   "https://live.artidijitalmedya.com/artidijital_brtv/brtv/playlist.m3u8",
+   "https://live.artidijitalmedya.com/artidijital_brtv/brtv/chunks.m3u8"
+  ],
+  "Çankırı Tv": [
+   "https://yayin1.canlitv.fun/canlitv/cankiritv.stream/playlist.m3u8?hash=26d1f57f114e0d675b5baf70abb845a1",
+   "https://yayin1.canlitv.fun/canlitv/cankiritv.stream/playlist.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435"
+  ],
+  "Can Tempo TV": [
+   "https://live.artidijitalmedya.com/artidijital_tempotv/tempotv/chunks.m3u8"
+  ],
+  "Cartoon Network": [
+   "https://yayin2.canlitv.fun/live/cartoon-network.stream/playlist.m3u8?hash=26d1f57f114e0d675b5baf70abb845a1",
+   "https://yayin2.canlitv.fun/live/cartoon-network.stream/playlist.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435"
+  ],
+  "Cay TV": [
+   "https://edge1.socialsmart.tv/caytv/bant1/playlist.m3u8",
+   "https://edge.taksimbilisim.com/caytv/bant1/playlist.m3u8"
+  ],
+  "CBC Tv": [
+   "https://yayin2.canlitv.fun/live/cbc.stream/playlist.m3u8?hash=26d1f57f114e0d675b5baf70abb845a1",
+   "https://yayin2.canlitv.fun/live/cbc.stream/playlist.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435"
+  ],
+  "Cem TV": [
+   "https://panel.5gtvhosting.com:2020/hls/cemtv/cemtv.m3u8"
+  ],
+  "CGTN Documentary": [
+   "https://english-livebkali.cgtn.com/live/doccgtn.m3u8"
+  ],
+  "Çiftçi Tv": [
+   "https://live.artidijitalmedya.com/artidijital_ciftcitv/ciftcitv/playlist.m3u8",
+   "https://live.artidijitalmedya.com/artidijital_ciftcitv/ciftcitv/chunks.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435"
+  ],
+  "Cine 1": [
+   "https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3.m3u8",
+   "https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3_output_0.m3u8"
+  ],
+  "Cine5 TV": [
+   "https://host.onlineradyotv.net:8081/cine5tv/index.m3u8"
+  ],
+  "Çizgi 48 TV": [
+   "https://ip44.radyotelekomtv.com:3810/live/cizgitvlive.m3u8"
+  ],
+  "CNBC-e": [
+   "https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8",
+   "https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435",
+   "https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e_360p.m3u8",
+   "https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e_720p.m3u8",
+   "https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e_480p.m3u8",
+   "https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e_1080p.m3u8"
+  ],
+  "CNN Türk": [
+   "https://yayin2.canlitv.fun/live/cnnturk.stream/playlist.m3u8?hash=26d1f57f114e0d675b5baf70abb845a1",
+   "https://yayin2.canlitv.fun/live/cnnturk.stream/playlist.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435"
+  ],
+  "Damar Türk TV": [
+   "https://stream.yayintescil.com:3183/hybrid/play.m3u8"
+  ],
+  "Deniz Postası TV": [
+   "https://live.artidijitalmedya.com/artidijital_denizpostasi/denizpostasi/playlist.m3u8",
+   "https://live.artidijitalmedya.com/artidijital_denizpostasi/denizpostasi/chunks.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435"
+  ],
+  "Deutsche Welle English": [
+   "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/stream01/streamPlaylist.m3u8"
+  ],
+  "DHA [Not 24/7]": [
+   "https://603c568fccdf5.streamlock.net/live/dhaweb1_C5efC/playlist.m3u8"
+  ],
+  "DMAX": [
+   "https://dogus.daioncdn.net/dmax/dmax.m3u8?ce=3&app=5a02c599-d17e-4982-9b04-090934d51af7"
+  ],
+  "Dream Turk": [
+   "https://live.duhnet.tv/S2/HLS_LIVE/dreamturknp/playlist.m3u8"
+  ],
+  "Dünya TV": [
+   "https://yayin2.canlitv.fun/live/dunyatv.stream/playlist.m3u8?hash=26d1f57f114e0d675b5baf70abb845a1",
+   "https://yayin2.canlitv.fun/live/dunyatv.stream/playlist.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435"
+  ],
+  "Düzce Tv": [
+   "https://yayin1.canlitv.fun/canlitv/duzcetv.stream/playlist.m3u8?hash=26d1f57f114e0d675b5baf70abb845a1",
+   "https://yayin1.canlitv.fun/canlitv/duzcetv.stream/playlist.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435"
+  ],
+  "Edessa TV": [
+   "https://canli.edessatv.com/hls/stream.m3u8"
+  ],
+  "Edirne Tv": [
+   "https://yayin.edirnetv.com:8088/hls/etvcanliyayin.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435"
+  ],
+  "Ege Live TV": [
+   "https://yayin1.canlitv.fun/canlitv/egelivetv.stream/playlist.m3u8?hash=26d1f57f114e0d675b5baf70abb845a1",
+   "https://yayin1.canlitv.fun/canlitv/egelivetv.stream/playlist.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435"
+  ],
+  "Ekol Sports": [
+   "https://ekoltv-live.ercdn.net/ekolsport/ekolsport.m3u8",
+   "https://ekoltv-live.ercdn.net/ekolsport/ekolsport_1080p.m3u8",
+   "https://ekoltv-live.ercdn.net/ekolsport/ekolsport_720p.m3u8",
+   "https://ekoltv-live.ercdn.net/ekolsport/ekolsport_360p.m3u8"
+  ],
+  "Ekol TV": [
+   "https://ekoltv-live.ercdn.net/ekoltv/ekoltv_1080p.m3u8",
+   "https://ekoltv-live.ercdn.net/ekoltv/ekoltv.m3u8",
+   "https://ekoltv-live.ercdn.net/ekoltv/ekoltv_720p.m3u8",
+   "https://ekoltv-live.ercdn.net/ekoltv/ekoltv_360p.m3u8"
+  ],
+  "EKOTÜRK": [
+   "https://cdn.ekoturk.net/hls/master.m3u8",
+   "https://cdn.ekoturk.net/hls/720p.m3u8",
+   "https://cdn.ekoturk.net/hls/320p.m3u8",
+   "https://cdn.ekoturk.net/hls/240p.m3u8"
+  ],
+  "Elsharq TV [Not 24/7]": [
+   "https://mn-nl.mncdn.com/elsharq_live/live/playlist.m3u8"
+  ],
+  "Erciyes TV": [
+   "https://live.artidijitalmedya.com/artidijital_erciyestv/erciyestv/playlist.m3u8",
+   "https://live.artidijitalmedya.com/artidijital_erciyestv/erciyestv/chunks.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435"
+  ],
+  "ERT Cosmos": [
+   "https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTCosmos_Cyprus/default/index.m3u8"
+  ],
+  "ERTV": [
+   "https://live.artidijitalmedya.com/artidijital_ertv_new/ertv/playlist.m3u8",
+   "https://live.artidijitalmedya.com/artidijital_ertv_new/ertv/chunks.m3u8"
+  ],
+  "Erzurum Web TV": [
+   "https://win29.yayin.com.tr/erzurumwebtv/erzurumwebtv/iptvdelisi.m3u8",
+   "https://win29.yayin.com.tr/erzurumwebtv/erzurumwebtv/playlist.m3u8"
+  ],
+  "ES TV": [
+   "https://live.artidijitalmedya.com/artidijital_estv/estv/playlist.m3u8",
+   "https://live.artidijitalmedya.com/artidijital_estv/estv/chunks.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435"
+  ],
+  "ETV Kayseri": [
+   "https://live.artidijitalmedya.com/artidijital_etv/etv/playlist.m3u8",
+   "https://live.artidijitalmedya.com/artidijital_etv/etv/chunks.m3u8"
+  ],
+  "Etv Manisa": [
+   "https://edge1.socialsmart.tv/manisaetv/bant1/playlist.m3u8",
+   "https://edge1.taksimbilisim.com/manisaetv/bant1/chunks.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435"
+  ],
+  "Euro D": [
+   "https://live.duhnet.tv/S2/HLS_LIVE/eurodnp/playlist.m3u8"
+  ],
+  "FB TV": [
+   "https://yayin2.canlitv.fun/live/fbtv.stream/playlist.m3u8?hash=26d1f57f114e0d675b5baf70abb845a1",
+   "https://yayin2.canlitv.fun/live/fbtv.stream/playlist.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435"
+  ],
+  "Finans Turk TV": [
+   "https://yayin30.haber100.com/live/finansturk/playlist.m3u8",
+   "https://yayin3.haber100.com/live/finansturk/playlist.m3u8"
+  ],
+  "Flash Haber TV": [
+   "https://b01c02nl.mediatriple.net/videoonlylive/mtyycglqauzjhlive/broadcast_67c053c48829f.smil/playlist.m3u8",
+   "https://b01c02nl.mediatriple.net/videoonlylive/mtyycglqauzjhlive/broadcast_67c053c48829f.smil/mt_1.m3u8",
+   "https://b01c02nl.mediatriple.net/videoonlylive/mtyycglqauzjhlive/broadcast_67c053c48829f.smil/mt_2.m3u8",
+   "https://b01c02nl.mediatriple.net/videoonlylive/mtyycglqauzjhlive/broadcast_67c053c48829f.smil/mt_0.m3u8"
+  ],
+  "Flash Tv": [
+   "https://b01c02nl.mediatriple.net/videoonlylive/mtyycglqauzjhlive/broadcast_67c053c48829f.smil/mt_0.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435"
+  ],
+  "Fortuna TV": [
+   "https://edge1.socialsmart.tv/ftvturk/bant1/playlist.m3u8",
+   "https://edge2.taksimbilisim.com/ftvturk/bant1/playlist.m3u8",
+   "https://edge.taksimbilisim.com/ftvturk/bant1/playlist.m3u8",
+   "https://edge2.taksimbilisim.com/ftvturk/bant1/chunks.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435"
+  ],
+  "Franken Tv": [
+   "https://stream03.welocal.stream/stream/fhd-frankenfernsehen_199261/ngrp:stream_all/playlist.m3u8"
+  ],
+  "FRT TV": [
+   "https://edge1.taksimbilisim.com/frttv/bant1/playlist.m3u8",
+   "https://edge1.taksimbilisim.com/frttv/bant1/chunks.m3u8"
+  ],
+  "GRT TV": [
+   "https://live.artidijitalmedya.com/artidijital_grt/grt/chunks.m3u8"
+  ],
+  "Guneydogu TV": [
+   "https://edge1.socialsmart.tv/gtv/bant1/playlist.m3u8",
+   "https://edge2.taksimbilisim.com/gtv/bant1/chunks.m3u8"
+  ],
+  "GZT": [
+   "https://gzttv-live.lg.mncdn.com/gzttv/gzttv/playlist.m3u8",
+   "https://gzttv-live.lg.mncdn.com/gzttv-live/gzttv/playlist.m3u8"
+  ],
+  "Haber61 TV": [
+   "https://cdn-haber61tv.yayin.com.tr/haber61tv/smil:haber61tv.smil/index.m3u8",
+   "https://win8.yayin.com.tr/haber61tv/smil:haber61tv.smil/playlist.m3u8",
+   "https://cdn1-haber61tv.yayin.com.tr/haber61tv/tracks-v2a1/mono.m3u8",
+   "https://cdn-haber61tv.yayin.com.tr/haber61tv/smil:haber61tv.smil/tracks-v2a1/mono.m3u8",
+   "https://cdn-haber61tv.yayin.com.tr/haber61tv/smil:haber61tv.smil/tracks-v1a1/mono.m3u8",
+   "https://win8.yayin.com.tr/haber61tv/smil:haber61tv.smil/tracks-v2a1/mono.m3u8",
+   "https://win8.yayin.com.tr/haber61tv/smil:haber61tv.smil/tracks-v1a1/mono.m3u8"
+  ],
+  "Haber Global [Not 24/7]": [
+   "https://tv.ensonhaber.com/haberglobal/haberglobal.m3u8",
+   "https://tv.ensonhaber.com/haberglobal/haberglobal_720p.m3u8",
+   "https://tv.ensonhaber.com/haberglobal/haberglobal_480p.m3u8",
+   "https://tv.ensonhaber.com/haberglobal/haberglobal_360p.m3u8"
+  ],
+  "Habertürk": [
+   "https://tv.ensonhaber.com/haberturk/haberturk.m3u8",
+   "https://www.canlitv.me/live/haberturkcanli-hd-izle",
+   "https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/haberturktv/haberturktv_1080p.m3u8",
+   "https://ciner-live.daioncdn.net/haberturktv/haberturktv.m3u8",
+   "https://tv.ensonhaber.com/haberturk/haberturk_1080p.m3u8",
+   "https://tv.ensonhaber.com/haberturk/haberturk_720p.m3u8",
+   "https://tv.ensonhaber.com/haberturk/haberturk_480p.m3u8",
+   "https://tv.ensonhaber.com/haberturk/haberturk_360p.m3u8"
+  ],
+  "Halk TV": [
+   "https://halktv-live.daioncdn.net/halktv/halktv.m3u8",
+   "https://www.canlitv.me/live/halk-tv-canli-kesintisiz",
+   "https://halktv-live.daioncdn.net/halktv/halktv_1080p.m3u8",
+   "https://halktv-live.daioncdn.net/halktv/halktv_720p.m3u8",
+   "https://halktv-live.daioncdn.net/halktv/halktv_480p.m3u8",
+   "https://halktv-live.daioncdn.net/halktv/halktv_360p.m3u8"
+  ],
+  "HTSpor TV": [
+   "https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web",
+   "https://ciner-live.ercdn.net/htspor/htspor.m3u8"
+  ],
+  "Hunat TV": [
+   "https://59cba4d34b678.streamlock.net/canlitv/hunattv/playlist.m3u8",
+   "https://live.artidijitalmedya.com/artidijital_hunattv/hunattv/playlist.m3u8",
+   "https://live.artidijitalmedya.com/artidijital_hunattv/hunattv/chunks.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435"
+  ],
+  "İmedi Tv": [
+   "https://tv.cdn.xsg.ge/imedihd/tracks-v1a1/mono.m3u8"
+  ],
+  "İzmir Türk TV": [
+   "https://yayin1.canlitv.fun/canlitv/izmirturktv.stream/playlist.m3u8?hash=26d1f57f114e0d675b5baf70abb845a1",
+   "https://yayin1.canlitv.fun/canlitv/izmirturktv.stream/playlist.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435"
+  ],
+  "Icel TV": [
+   "https://edge1.socialsmart.tv/iceltv/bant1/playlist.m3u8",
+   "https://edge1.taksimbilisim.com/iceltv/bant1/playlist.m3u8",
+   "https://edge1.taksimbilisim.com/iceltv/bant1/chunks.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435"
+  ],
+  "Ilke TV": [
+   "https://stream.ilketv.com.tr/hls/ilkecanli.m3u8"
+  ],
+  "India Today": [
+   "https://indiatodaylive.akamaized.net/hls/live/2014320/indiatoday/indiatodaylive/live_234p/chunks.m3u8"
+  ],
+  "Kanal 15": [
+   "https://live.artidijitalmedya.com/artidijital_kanal15/kanal15/playlist.m3u8",
+   "https://live.artidijitalmedya.com/artidijital_kanal15/kanal15/chunks.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435"
+  ],
+  "Kanal 19": [
+   "https://live.euromediacenter.com/kanal19/tracks-v1a1/playlist.m3u8",
+   "https://live.euromediacenter.com/kanal19/tracks-v1a1/mono.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435"
+  ],
+  "Kanal 23": [
+   "https://cdn-kanal23.yayin.com.tr/kanal23/index.m3u8",
+   "https://live.artidijitalmedya.com/artidijital_kanal23/kanal23/playlist.m3u8",
+   "https://live.artidijitalmedya.com/artidijital_kanal23/kanal23/chunks.m3u8?",
+   "https://cdn-kanal23.yayin.com.tr/kanal23/tracks-v2a1/mono.m3u8",
+   "https://cdn-kanal23.yayin.com.tr/kanal23/tracks-v3a1/mono.m3u8",
+   "https://cdn-kanal23.yayin.com.tr/kanal23/tracks-v1a1/mono.m3u8"
+  ],
+  "Kanal 26": [
+   "https://live.artidijitalmedya.com/artidijital_kanal26/kanal26/playlist.m3u8",
+   "https://live.artidijitalmedya.com/artidijital_kanal26/kanal26/chunks.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435"
+  ],
+  "Kanal 3 [Not 24/7]": [
+   "https://live.artidijitalmedya.com/artidijital_kanal3/kanal3/playlist.m3u8",
+   "https://edge2.taksimbilisim.com/kanal32/bant1/chunks.m3u8"
+  ],
+  "Kanal 32": [
+   "https://edge1.socialsmart.tv/kanal32/bant1/playlist.m3u8",
+   "https://edge2.taksimbilisim.com/kanal32/bant1/chunks.m3u8"
+  ],
+  "Kanal 33": [
+   "https://edge1.socialsmart.tv/kanal33/bant1/playlist.m3u8",
+   "https://edge2.taksimbilisim.com/kanal33/bant1/playlist.m3u8",
+   "https://edge2.taksimbilisim.com/kanal33/bant1/chunks.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435"
+  ],
+  "Kanal 34": [
+   "https://vdo.digitalbox.xyz:3266/live/kanal34tvlive.m3u8",
+   "https://live.euromediacenter.com/kanal34/tracks-v1a1/playlist.m3u8",
+   "https://live.euromediacenter.com/kanal34/tracks-v1a1/mono.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435"
+  ],
+  "Kanal 38": [
+   "https://yayin1.canlitv.fun/canlitv/kanal38.stream/playlist.m3u8?hash=26d1f57f114e0d675b5baf70abb845a1",
+   "https://yayin1.canlitv.fun/canlitv/kanal38.stream/playlist.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435"
+  ],
+  "Kanal 41": [
+   "https://live.artidijitalmedya.com/artidijital_tv41/tv41/playlist.m3u8",
+   "https://live.artidijitalmedya.com/artidijital_tv41/tv41/chunks.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435"
+  ],
+  "Kanal 58": [
+   "https://live.artidijitalmedya.com/artidijital_kanal58/kanal58/playlist.m3u8",
+   "https://live.artidijitalmedya.com/artidijital_kanal58/kanal58/chunks.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435"
+  ],
+  "Kanal 7": [
+   "https://kanal7-live.daioncdn.net/kanal7/kanal7.m3u8",
+   "https://kanal7-live.daioncdn.net/kanal7/kanal7_1080p.m3u8",
+   "https://kanal7-live.daioncdn.net/kanal7/kanal7_480p.m3u8",
+   "https://kanal7-live.daioncdn.net/kanal7/kanal7_720p.m3u8",
+   "https://kanal7-live.daioncdn.net/kanal7/kanal7_360p.m3u8",
+   "https://kanal7.daioncdn.net/kanal7/kanal7_1080p.m3u8?&sid=798fsk97cfv5&app=f99587ad-1637-494d-8255-da35b09d17a1&ce=3"
+  ],
+  "Kanal 7 Avrupa": [
+   "https://livetv.radyotvonline.net/kanal7live/kanal7avr/playlist.m3u8",
+   "https://livetv.radyotvonline.net/kanal7live/kanal7avr/chunklist.m3u8"
+  ],
+  "Kanal Avrupa": [
+   "https://cdn-kanalavrupa.yayin.com.tr/kanalavrupa/tracks-v2a1/playlist.m3u8",
+   "https://cdn-kanalavrupa.yayin.com.tr/kanalavrupa/tracks-v2a1/mono.m3u8"
+  ],
+  "Kanal B": [
+   "https://canli.kanalb.tr/hls/kanalb/index.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435"
+  ],
+  "Kanal D": [
+   "https://kdlive.duhnet.tv/S2/HLS_LIVE/kanalddainp/playlist.m3u8",
+   "https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web",
+   "https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=kanald_web&ce=3",
+   "https://demiroren.daioncdn.net/kanald/kanald_1080p.m3u8?app=kanald_web"
+  ],
+  "Kanal Fırat": [
+   "https://live.artidijitalmedya.com/artidijital_kanalfirat/kanalfirat/playlist.m3u8",
+   "https://live.artidijitalmedya.com/artidijital_kanalfirat/kanalfirat/chunks.m3u8"
+  ],
+  "Kanal Plus": [
+   "https://live.artidijitalmedya.com/artidijital_kanalplus/kanalplus/mpeg/playlist.m3u8",
+   "https://live.artidijitalmedya.com/artidijital_kanalplus/kanalplus/mpeg/chunks.m3u8"
+  ],
+  "Kanal S Az": [
+   "https://yayin2.canlitv.fun/live/kanals.stream/playlist.m3u8?hash=26d1f57f114e0d675b5baf70abb845a1",
+   "https://yayin2.canlitv.fun/live/kanals.stream/playlist.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435"
+  ],
+  "Kanal Sim": [
+   "https://yayin1.canlitv.fun/canlitv/simtv.stream/playlist.m3u8?hash=26d1f57f114e0d675b5baf70abb845a1",
+   "https://yayin1.canlitv.fun/canlitv/simtv.stream/playlist.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435"
+  ],
+  "Kanal T": [
+   "https://edge.kuzeykibrissmart.tv/kanalt/bant1/chunks.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435"
+  ],
+  "Kanal Urfa": [
+   "https://edge2.taksimbilisim.com/kanalurfa/bant1/playlist.m3u8",
+   "https://edge2.taksimbilisim.com/kanalurfa/bant1/chunks.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435"
+  ],
+  "Kanal V": [
+   "https://live.artidijitalmedya.com/artidijital_kanalv/kanalv/playlist.m3u8",
+   "https://live.artidijitalmedya.com/artidijital_kanalv/kanalv/chunks.m3u8"
+  ],
+  "Karadeniz TV": [
+   "https://panel.5gtvhosting.com/hls/karadeniztv/karadeniztv.m3u8"
+  ],
+  "Kardelen Tv": [
+   "https://edge2.taksimbilisim.com/kardelentv/bant1/chunks.m3u8"
+  ],
+  "Kayi TV": [
+   "https://mediaserver1.castpin.com/hls/kayitv/index.m3u8"
+  ],
+  "Kay TV": [
+   "https://live.artidijitalmedya.com/artidijital_kaytv/kaytv/playlist.m3u8",
+   "https://live.artidijitalmedya.com/artidijital_kaytv/kaytv/chunks.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435"
+  ],
+  "Kent Turk [Not 24/7]": [
+   "https://live.artidijitalmedya.com/artidijital_kentturktv/kentturktv/playlist.m3u8"
+  ],
+  "Kent Türk TV": [
+   "https://live.artidijitalmedya.com/artidijital_kentturktv/kentturktv/chunks.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435"
+  ],
+  "Kıbrıs Ada Tv": [
+   "https://yayin2.canlitv.fun/live/kibrisadatv.stream/playlist.m3u8?hash=26d1f57f114e0d675b5baf70abb845a1",
+   "https://yayin2.canlitv.fun/live/kibrisadatv.stream/playlist.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435"
+  ],
+  "Kıbrıs Genç Tv": [
+   "https://yayin1.canlitv.fun/canlitv/genctv.stream/playlist.m3u8?hash=26d1f57f114e0d675b5baf70abb845a1",
+   "https://yayin1.canlitv.fun/canlitv/genctv.stream/playlist.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435"
+  ],
+  "Kıbrıs Tv": [
+   "https://play.kibristv.com/stream/hls/stream.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435"
+  ],
+  "Kocaeli TV": [
+   "https://edge.taksimbilisim.com/kocaelitv/bant1/playlist.m3u8",
+   "https://edge2.taksimbilisim.com/kocaelitv/bant1/playlist.m3u8",
+   "https://edge2.taksimbilisim.com/kocaelitv/bant1/chunks.m3u8"
+  ],
+  "Kontra Tv": [
+   "https://kontralive.siliconweb.com/live/kontratv/kontralive/kontratv/chunks.m3u8"
+  ],
+  "Konya Olay TV": [
+   "https://live.artidijitalmedya.com/artidijital_konyaolaytv/konyaolaytv/playlist.m3u8"
+  ],
+  "Konya Ün Tv": [
+   "https://yayin1.canlitv.fun/canlitv/untv.stream/playlist.m3u8?hash=26d1f57f114e0d675b5baf70abb845a1"
+  ],
+  "Köy Tv": [
+   "https://yayin1.canlitv.fun/canlitv/koytv.stream/playlist.m3u8?hash=26d1f57f114e0d675b5baf70abb845a1",
+   "https://yayin1.canlitv.fun/canlitv/koytv.stream/playlist.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435"
+  ],
+  "Kral Pop TV": [
+   "https://dogus-live.daioncdn.net/kralpoptv/playlist.m3u8"
+  ],
+  "KRT": [
+   "https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/krthd.m3u8"
+  ],
+  "Life Tv": [
+   "https://live.artidijitalmedya.com/artidijital_lifetv/lifetv/playlist.m3u8",
+   "https://live.artidijitalmedya.com/artidijital_lifetv/lifetv/chunks.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435"
+  ],
+  "Line TV": [
+   "https://edge1.socialsmart.tv/linetv/bant1/playlist.m3u8",
+   "https://edge2.taksimbilisim.com/linetv/bant1/playlist.m3u8",
+   "https://edge2.taksimbilisim.com/linetv/bant1/chunks.m3u8"
+  ],
+  "Live TV": [
+   "https://tv.mobyservice.ru/livetv-web/index.m3u8"
+  ],
+  "Luys TV": [
+   "https://b01c02nl.mediatriple.net/videoonlylive/mtpayqrfkgirxelive/broadcast_5e91c5ac96898.smil/playlist.m3u8",
+   "https://b01c02nl.mediatriple.net/videoonlylive/mtpayqrfkgirxelive/broadcast_5e91c5ac96898.smil/mt_2.m3u8",
+   "https://b01c02nl.mediatriple.net/videoonlylive/mtpayqrfkgirxelive/broadcast_5e91c5ac96898.smil/mt_0.m3u8",
+   "https://b01c02nl.mediatriple.net/videoonlylive/mtpayqrfkgirxelive/broadcast_5e91c5ac96898.smil/mt_1.m3u8"
+  ],
+  "Malatya Vuslat TV": [
+   "https://live.artidijitalmedya.com/artidijital_vuslattv/vuslattv/playlist.m3u8",
+   "https://live.artidijitalmedya.com/artidijital_vuslattv/vuslattv/chunks.m3u8"
+  ],
+  "Marmara Tv": [
+   "https://yayin1.canlitv.fun/canlitv/marmaratv.stream/playlist.m3u8?hash=26d1f57f114e0d675b5baf70abb845a1",
+   "https://yayin1.canlitv.fun/canlitv/marmaratv.stream/playlist.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435"
+  ],
+  "Mavi Karadeniz Tv": [
+   "https://live.artidijitalmedya.com/artidijital_mavikaradeniz/mavikaradeniz/playlist.m3u8",
+   "https://live.artidijitalmedya.com/artidijital_mavikaradeniz/mavikaradeniz/chunks.m3u8"
+  ],
+  "Max Music TV": [
+   "https://cdn4.yayin.com.tr/maxtv/tracks-v1a1/mono.m3u8"
+  ],
+  "Medeniyet Tv": [
+   "https://yayin2.canlitv.fun/live/medeniyettv.stream/playlist.m3u8?hash=26d1f57f114e0d675b5baf70abb845a1",
+   "https://yayin2.canlitv.fun/live/medeniyettv.stream/playlist.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435"
+  ],
+  "Mekameleen TV": [
+   "https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/playlist.m3u8",
+   "https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/chunklist_b928000.m3u8",
+   "https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/chunklist_b3128000.m3u8",
+   "https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/chunklist_b2128000.m3u8"
+  ],
+  "Mercan Tv": [
+   "https://live.artidijitalmedya.com/artidijital_mercantv/mercantv/playlist.m3u8",
+   "https://live.artidijitalmedya.com/artidijital_mercantv/mercantv/chunks.m3u8"
+  ],
+  "Minika Cocuk": [
+   "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8",
+   "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435",
+   "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk_720p.m3u8",
+   "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk_480p.m3u8",
+   "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk_360p.m3u8"
+  ],
+  "Minika Go": [
+   "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8",
+   "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435",
+   "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago_720p.m3u8",
+   "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago_480p.m3u8",
+   "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago_360p.m3u8"
+  ],
+  "Moj TV": [
+   "https://mojhls.wns.live/hls/stream.m3u8"
+  ],
+  "MTurk TV": [
+   "https://edge1.taksimbilisim.com/muglaturk/bant1/playlist.m3u8"
+  ],
+  "Niederbayern TV": [
+   "https://stream03.welocal.stream/stream/fhd-nbydeggendorf_99148/ngrp:stream_all/chunklist.m3u8"
+  ],
+  "NOA4 Hamburg": [
+   "https://hls1.wtnet.de/noa4/apple/wifi4000.m3u8"
+  ],
+  "NOW TV": [
+   "https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8",
+   "https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_360p.m3u8",
+   "https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8",
+   "https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435",
+   "https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_480p.m3u8"
+  ],
+  "NTV (Turkiye)": [
+   "https://dogus.daioncdn.net/ntv/ntv.m3u8?app=ntv_web"
+  ],
+  "Number 1 Ask TV": [
+   "https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e18f9cea15_1/playlist.m3u8"
+  ],
+  "Number 1 Damar": [
+   "https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e198784bdc_1/playlist.m3u8"
+  ],
+  "Number 1 Dance TV": [
+   "https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2aa8acf44_1/playlist.m3u8"
+  ],
+  "Number 1 TV": [
+   "https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17cd59e8b.smil/playlist.m3u8"
+  ],
+  "Oberpfalz Tv": [
+   "https://stream04.welocal.stream/stream/fhd-otv_496277/ngrp:stream_all/chunklist_b3628000.m3u8"
+  ],
+  "Offener Kanal Berlin": [
+   "https://alex-stream.rosebud-media.de/bounce/alexlivetv50.smil/chunklist_b2128000_slGER.m3u8"
+  ],
+  "OKKU Tv": [
+   "https://yayin1.canlitv.fun/canlitv/okkutv.stream/playlist.m3u8?hash=26d1f57f114e0d675b5baf70abb845a1",
+   "https://yayin1.canlitv.fun/canlitv/okkutv.stream/playlist.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435"
+  ],
+  "OlayTurk TV": [
+   "https://live.artidijitalmedya.com/artidijital_olayturk/olayturk/playlist.m3u8",
+   "https://live.artidijitalmedya.com/artidijital_olayturk/olayturk/chunks.m3u8"
+  ],
+  "OWAZY TV": [
+   "https://alpha.tv.online.tm/hls/ch005_720/index.m3u8"
+  ],
+  "Persiana Turkiye": [
+   "https://turkhls.persiana.live/hls/stream.m3u8"
+  ],
+  "Power Dance TV": [
+   "https://livetv.powerapp.com.tr/dance/dance.smil/playlist.m3u8",
+   "https://listen.powerapp.com.tr/dance/dance.smil/playlist.m3u8"
+  ],
+  "Power Love TV": [
+   "https://livetv.powerapp.com.tr/plove/love.smil/playlist.m3u8",
+   "https://listen.powerapp.com.tr/plove/love.smil/playlist.m3u8"
+  ],
+  "PowerTurk Akustik TV": [
+   "https://livetv.powerapp.com.tr/pturkakustik/akustik.smil/playlist.m3u8",
+   "https://listen.powerapp.com.tr/pturkakustik/akustik.smil/playlist.m3u8"
+  ],
+  "PowerTurk Slow TV": [
+   "https://livetv.powerapp.com.tr/pturkslow/slow.smil/playlist.m3u8",
+   "https://listen.powerapp.com.tr/pturkslow/slow.smil/chunks.m3u8",
+   "https://listen.powerapp.com.tr/pturkslow/slow.smil/playlist.m3u8"
+  ],
+  "PowerTurk Taptaze TV": [
+   "https://livetv.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8",
+   "https://listen.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8"
+  ],
+  "PowerTurk TV": [
+   "https://live.artidijitalmedya.com/artidijital_powerturktv/powerturktv/playlist.m3u8",
+   "https://livetv.powerapp.com.tr/powerturkTV/powerturkhd.smil/playlist.m3u8",
+   "https://livetv.powerapp.com.tr/powerturkTV/powerturkhd.smil/playlists.m3u8"
+  ],
+  "Power TV": [
+   "https://livetv.powerapp.com.tr/powerTV/powerhd.smil/playlist.m3u8",
+   "https://live.artidijitalmedya.com/artidijital_powertv/powertv/playlist.m3u8"
+  ],
+  "RIK Sat": [
+   "https://l3.cloudskep.com/cybcsat/abr/playlist.m3u8"
+  ],
+  "RT (Russia Today)": [
+   "https://rt-glb.rttv.com/dvr/rtnews/playlist.m3u8"
+  ],
+  "Ruha TV": [
+   "https://ruhatv.radyotelekom.com.tr:3515/live/ruhatvlive.m3u8"
+  ],
+  "Rusya Moskova": [
+   "https://hls-spb03.timetechnology.ru:8080/2722/hls/fcdac098bed8c78a/live.m3u8"
+  ],
+  "Sercem TV": [
+   "https://canli.sercemtv.com.tr/hls/0/stream.m3u8"
+  ],
+  "Show Max": [
+   "https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showmax/showmax.m3u8",
+   "https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showmax/showmax_1080p.m3u8",
+   "https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showmax/showmax_480p.m3u8",
+   "https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showmax/showmax_720p.m3u8",
+   "https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showmax/showmax_360p.m3u8"
+  ],
+  "Show Turk": [
+   "https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showturk/showturk.m3u8",
+   "https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showturk/showturk_1080p.m3u8",
+   "https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showturk/showturk_360p.m3u8",
+   "https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showturk/showturk_480p.m3u8",
+   "https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showturk/showturk_720p.m3u8"
+  ],
+  "Show TV": [
+   "https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv.m3u8",
+   "https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv_1080p.m3u8",
+   "https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv_720p.m3u8",
+   "https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv_480p.m3u8",
+   "https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv_360p.m3u8"
+  ],
+  "Sigma TV": [
+   "https://ottstream4.primetel.com.cy/streaming-web/SigmaLive/playlist_2000.m3u8"
+  ],
+  "Sonmez TV": [
+   "https://sonmeztv.ozelip.com.tr:3826/live/sonmeztvlive.m3u8",
+   "https://yayin1.canlitv.fun/canlitv/sonmeztv.stream/playlist.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435"
+  ],
+  "Sonsöz TV": [
+   "https://yayin1.canlitv.fun/canlitv/gokkusagi.stream/playlist.m3u8?hash=26d1f57f114e0d675b5baf70abb845a1",
+   "https://yayin1.canlitv.fun/canlitv/gokkusagi.stream/playlist.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435"
+  ],
+  "Sozcu TV": [
+   "https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/szchd.m3u8"
+  ],
+  "Spacetoon Turkey [Not 24/7]": [
+   "https://live-tr-next.spacetoongo.com/ST_TR_NEXT/hls/h7qefeiwfbjn1.m3u8"
+  ],
+  "Space TV": [
+   "https://yayin2.canlitv.fun/live/spacetv.stream/playlist.m3u8?hash=26d1f57f114e0d675b5baf70abb845a1",
+   "https://yayin2.canlitv.fun/live/spacetv.stream/playlist.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435"
+  ],
+  "Star TV": [
+   "https://dogus.daioncdn.net/startv/startv_720p.m3u8?app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3&sid=8l4w3lst4co5",
+   "https://dogus.daioncdn.net/startv/startv_720p.m3u8?&sid=8l4w3lst4co5&app=a20ac41e-bdc3-4aa1-934d-26b484480ac9&ce=3",
+   "https://dogus.daioncdn.net/startv/startv.m3u8?app=a20ac41e-bdc3-4aa1-934d-26b484480ac9",
+   "https://dogus-live.daioncdn.net/startv/startv.m3u8"
+  ],
+  "Sun RTV [Not 24/7]": [
+   "https://live.artidijitalmedya.com/artidijital_sunrtv/sunrtv/playlist.m3u8"
+  ],
+  "Sun Tv": [
+   "https://live.artidijitalmedya.com/artidijital_sunrtv/sunrtv/chunks.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435"
+  ],
+  "TBMM TV": [
+   "https://meclistv-live.ercdn.net/meclistv/meclistv.m3u8",
+   "https://meclistv-live.ercdn.net/meclistv/meclistv.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435"
+  ],
+  "Telenews": [
+   "https://cdn4.yayin.com.tr/telenews/index.m3u8"
+  ],
+  "Tempo TV": [
+   "https://live.artidijitalmedya.com/artidijital_tempotv/tempotv/playlist.m3u8"
+  ],
+  "teve2": [
+   "https://demiroren.daioncdn.net/teve2/teve2_1080p.m3u8?&sid=79g13gdxxsc7&app=6aab838a-437e-4a1b-bbd0-e30f79cdbbbd&ce=3",
+   "https://demiroren-live.daioncdn.net/teve2/teve2.m3u8",
+   "https://yayin2.canlitv.fun/live/teve2.stream/playlist.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435"
+  ],
+  "TGRT Belgesel [Not 24/7]": [
+   "https://b01c02nl.mediatriple.net/videoonlylive/mtsxxkzwwuqtglive/broadcast_5fe462afc6a0e.smil/playlist.m3u8"
+  ],
+  "TGRT Haber": [
+   "https://canli.tgrthaber.com/tgrt.m3u8",
+   "https://b01c02nl.mediatriple.net/videoonlylive/mtsxxkzwwuqtglive/broadcast_5fe4598be8e5d.smil/playlist.m3u8"
+  ],
+  "TH Türk Haber": [
+   "https://edge2.taksimbilisim.com/turkhaber/bant1/chunks.m3u8"
+  ],
+  "Tivi 6": [
+   "https://live.artidijitalmedya.com/artidijital_tivi6/tivi6/playlist.m3u8",
+   "https://live.artidijitalmedya.com/artidijital_tivi6/tivi6/chunks.m3u8"
+  ],
+  "Tivibu Spor": [
+   "https://yayin2.canlitv.fun/live/tivibuspor.stream/playlist.m3u8?hash=26d1f57f114e0d675b5baf70abb845a1",
+   "https://yayin2.canlitv.fun/live/tivibuspor.stream/playlist.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435"
+  ],
+  "TJK TV": [
+   "https://tjktv-live.tjk.org/tjktv.m3u8",
+   "https://tjktv-live.tjk.org/tjktv.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435",
+   "https://tjktv-live.tjk.org/tjktv_720p.m3u8",
+   "https://tjktv-live.tjk.org/tjktv_360p.m3u8",
+   "https://tjktv-live.tjk.org/tjktv_480p.m3u8",
+   "https://tjktv-live.tjk.org/tjktv/tjktv_1080p.m3u8"
+  ],
+  "TLC": [
+   "https://yayin2.canlitv.fun/live/tlc.stream/playlist.m3u8?hash=26d1f57f114e0d675b5baf70abb845a1",
+   "https://dogus-live.daioncdn.net/tlc/tlc_720p.m3u8",
+   "https://dogus-live.daioncdn.net/tlc/tlc.m3u8",
+   "https://dogus-live.daioncdn.net/tlc/playlist.m3u8",
+   "https://mn-nl.mncdn.com/blutv_tlc2/live.m3u8",
+   "https://tlcdvr.blutv.com/blutv_tlc_dvr2/live.m3u8",
+   "https://yayin2.canlitv.fun/live/tlc.stream/chunklist.m3u8?hash=26d1f57f114e0d675b5baf70abb845a1"
+  ],
+  "Tokat Süper Tv": [
+   "https://yayin1.canlitv.fun/canlitv/tokatsupertv.stream/playlist.m3u8?hash=26d1f57f114e0d675b5baf70abb845a1",
+   "https://yayin1.canlitv.fun/canlitv/tokatsupertv.stream/playlist.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435"
+  ],
+  "Ton Tv": [
+   "https://live.artidijitalmedya.com/artidijital_tontv/tontv/playlist.m3u8",
+   "https://live.artidijitalmedya.com/artidijital_tontv/tontv/chunks.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435"
+  ],
+  "Torba Tv": [
+   "https://yayin1.canlitv.fun/canlitv/torbatv.stream/playlist.m3u8?hash=26d1f57f114e0d675b5baf70abb845a1",
+   "https://yayin1.canlitv.fun/canlitv/torbatv.stream/playlist.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435"
+  ],
+  "TRT 1": [
+   "https://tv-trt1.medya.trt.com.tr/master.m3u8",
+   "https://tv-trt1.medya.trt.com.tr/master_720.m3u8",
+   "https://tv-trt1.medya.trt.com.tr/master.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435",
+   "https://tv-trt1.medya.trt.com.tr/master_480.m3u8",
+   "https://tv-trt1.medya.trt.com.tr/master_1080.m3u8",
+   "https://tv-trt1.medya.trt.com.tr/master_360.m3u8",
+   "https://trt.daioncdn.net/trt-1/master.m3u8?app=web"
+  ],
+  "TRT 2": [
+   "https://tv-trt2.medya.trt.com.tr/master.m3u8"
+  ],
+  "TRT Arabi": [
+   "https://tv-trtarabi.medya.trt.com.tr/master.m3u8",
+   "https://tv-trtarabi.medya.trt.com.tr/master_720.m3u8",
+   "https://tv-trtarabi.medya.trt.com.tr/master_1080.m3u8",
+   "https://tv-trtarabi.medya.trt.com.tr/master_480.m3u8",
+   "https://tv-trtarabi.medya.trt.com.tr/master_360.m3u8"
+  ],
+  "TRT Avaz": [
+   "https://tv-trtavaz.medya.trt.com.tr/master.m3u8",
+   "https://tv-trtavaz.medya.trt.com.tr/master_720.m3u8",
+   "https://tv-trtavaz.medya.trt.com.tr/master_360.m3u8",
+   "https://tv-trtavaz.medya.trt.com.tr/master_480.m3u8",
+   "https://tv-trtavaz.medya.trt.com.tr/master_1080.m3u8"
+  ],
+  "TRT Belgesel": [
+   "https://ceokzokgtd.erbvr.com/tabiitv/tabiitv.m3u8",
+   "https://www.canlitv.me/live/trtbelgesel-canli-izle/1",
+   "https://tv-trtbelgesel.medya.trt.com.tr/master_720.m3u8"
+  ],
+  "TRT Cocuk": [
+   "https://tv-trtcocuk.medya.trt.com.tr/master.m3u8",
+   "https://tv-trtcocuk.medya.trt.com.tr/master_720.m3u8"
+  ],
+  "TRT EBA": [
+   "https://tv-e-okul01.medya.trt.com.tr/master.m3u8",
+   "https://tv-e-okul01.medya.trt.com.tr/master.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435",
+   "https://tv-e-okul01.medya.trt.com.tr/master_720.m3u8"
+  ],
+  "TRT EBA Ilkokul": [
+   "https://tv-e-okul00.medya.trt.com.tr/master.m3u8"
+  ],
+  "TRT EBA Lise": [
+   "https://tv-e-okul02.medya.trt.com.tr/master.m3u8"
+  ],
+  "TRT Haber": [
+   "https://tv-trthaber.medya.trt.com.tr/master.m3u8",
+   "https://tv-trthaber.medya.trt.com.tr/master_360.m3u8",
+   "https://tv-trthaber.medya.trt.com.tr/master_480.m3u8",
+   "https://tv-trthaber.medya.trt.com.tr/master_1080.m3u8",
+   "https://tv-trthaber.medya.trt.com.tr/master_720.m3u8"
+  ],
+  "TRT Kurdi": [
+   "https://tv-trtkurdi.medya.trt.com.tr/master.m3u8",
+   "https://tv-trtkurdi.medya.trt.com.tr/master_360.m3u8",
+   "https://tv-trtkurdi.medya.trt.com.tr/master_480.m3u8",
+   "https://tv-trtkurdi.medya.trt.com.tr/master_720.m3u8",
+   "https://tv-trtkurdi.medya.trt.com.tr/master_1080.m3u8"
+  ],
+  "TRT Muzik": [
+   "https://stream8.cinerama.uz/1208/tracks-v1a1/mono.m3u8",
+   "https://tv-trtmuzik.medya.trt.com.tr/master_720.m3u8",
+   "https://tv-trtmuzik.medya.trt.com.tr/master.m3u8",
+   "https://tv-trtmuzik.medya.trt.com.tr/master_480.m3u8",
+   "https://tv-trtmuzik.medya.trt.com.tr/master_360.m3u8",
+   "https://tv-trtmuzik.medya.trt.com.tr/master_1080.m3u8"
+  ],
+  "TRT Spor": [
+   "https://ceokzokgtd.erbvr.com/tabiitv/tabiitv.m3u8"
+  ],
+  "TRT Spor Yıldız": [
+   "https://ceokzokgtd.erbvr.com/tabiitv/tabiitv.m3u8"
+  ],
+  "TRT Turk": [
+   "https://tv-trtturk.medya.trt.com.tr/master.m3u8",
+   "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/trt_turk/live.livx/playlist.m3u8",
+   "https://tv-trtturk.medya.trt.com.tr/master_360.m3u8",
+   "https://tv-trtturk.medya.trt.com.tr/master_720.m3u8",
+   "https://tv-trtturk.medya.trt.com.tr/master_480.m3u8",
+   "https://tv-trtturk.medya.trt.com.tr/master_1080.m3u8"
+  ],
+  "TRT World": [
+   "https://tv-trtworld.medya.trt.com.tr/master.m3u8",
+   "https://tv-trtworld.medya.trt.com.tr/master_1080.m3u8",
+   "https://tv-trtworld.medya.trt.com.tr/master_360.m3u8",
+   "https://tv-trtworld.medya.trt.com.tr/master_480.m3u8",
+   "https://tv-trtworld.medya.trt.com.tr/master_720.m3u8"
+  ],
+  "TurkHaber TV": [
+   "https://edge1.socialsmart.tv/turkhaber/bant1/playlist.m3u8",
+   "https://edge2.taksimbilisim.com/turkhaber/bant1/playlist.m3u8"
+  ],
+  "Türkmenistan Tv": [
+   "https://alpha.tv.online.tm/hls/ch007_720/index.m3u8"
+  ],
+  "Türkmen Sport Tv": [
+   "https://alpha.tv.online.tm/hls/ch004_720/index.m3u8"
+  ],
+  "Tv 1": [
+   "https://edge1.socialsmart.tv/tv1/bant1/playlist.m3u8",
+   "https://edge1.taksimbilisim.com/tv1/bant1/chunks.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435"
+  ],
+  "TV 100": [
+   "https://yayin2.canlitv.fun/live/tv100.stream/playlist.m3u8?hash=26d1f57f114e0d675b5baf70abb845a1",
+   "https://yayin2.canlitv.fun/live/tv100.stream/playlist.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435"
+  ],
+  "TV 264": [
+   "https://b01c02nl.mediatriple.net/videoonlylive/mtdxkkitgbrckilive/broadcast_5ee244263fd6d.smil/playlist.m3u8",
+   "https://b01c02nl.mediatriple.net/videoonlylive/mtdxkkitgbrckilive/broadcast_5ee244263fd6d.smil/mt_0.m3u8",
+   "https://b01c02nl.mediatriple.net/videoonlylive/mtdxkkitgbrckilive/broadcast_5ee244263fd6d.smil/mt_1.m3u8",
+   "https://b01c02nl.mediatriple.net/videoonlylive/mtdxkkitgbrckilive/broadcast_5ee244263fd6d.smil/mt_2.m3u8"
+  ],
+  "TV38": [
+   "https://yayin1.canlitv.fun/canlitv/tv38.stream/playlist.m3u8?hash=26d1f57f114e0d675b5baf70abb845a1",
+   "https://yayin1.canlitv.fun/canlitv/tv38.stream/playlist.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435"
+  ],
+  "TV 4": [
+   "https://tv4-live.lg.mncdn.com/tv4_turkmedya/live.m3u8",
+   "https://tv4-live.lg.mncdn.com/tv4_turkmedya/live_1080p3000000kbps/index.m3u8",
+   "https://tv4-live.lg.mncdn.com/tv4_turkmedya/live_480p1250000kbps/index.m3u8",
+   "https://tv4-live.lg.mncdn.com/tv4_turkmedya/live_360p500000kbps/index.m3u8"
+  ],
+  "TV 42": [
+   "https://canliyayin.tv42.com.tr/memfs/0c8c4bc7-550a-4239-8e3d-6f4d768391bb.m3u8",
+   "https://canliyayin.tv42.com.tr/memfs/0c8c4bc7-550a-4239-8e3d-6f4d768391bb_output_0.m3u8"
+  ],
+  "TV 52": [
+   "https://edge2.taksimbilisim.com/tv52/bant1/chunks.m3u8",
+   "https://edge2.taksimbilisim.com/tv52/bant1/chunks.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435"
+  ],
+  "TV8": [
+   "https://yayin2.canlitv.fun/live/tv-8.stream/playlist.m3u8?hash=26d1f57f114e0d675b5baf70abb845a1",
+   "https://tv8-live.daioncdn.net/tv8/tv8.m3u8",
+   "https://tv8.daioncdn.net/tv8/tv8.m3u8?app=7ddc255a-ef47-4e81-ab14-c0e5f2949788&ce=3",
+   "https://rkhubpaomb.turknet.ercdn.net/fwjkgpasof/tv8/tv8.m3u8"
+  ],
+  "TV8.5": [
+   "https://tv8.daioncdn.net/tv8bucuk/tv8bucuk_1080p.m3u8?&sid=79928ef2mqp9&app=bf58ab52-4865-4c81-b223-26b41009801e&ce=3",
+   "https://rkhubpaomb.turknet.ercdn.net/fwjkgpasof/tv8bucuk/tv8bucuk.m3u8",
+   "https://tv8.daioncdn.net/tv8bucuk/tv8bucuk.m3u8?app=bf58ab52-4865-4c81-b223-26b41009801e&ce=3",
+   "https://rkhubpaomb.turknet.ercdn.net/fwjkgpasof/tv8bucuk/tv8bucuk_480p.m3u8",
+   "https://rkhubpaomb.turknet.ercdn.net/fwjkgpasof/tv8bucuk/tv8bucuk_360p.m3u8",
+   "https://rkhubpaomb.turknet.ercdn.net/fwjkgpasof/tv8bucuk/tv8bucuk_720p.m3u8",
+   "https://rkhubpaomb.turknet.ercdn.net/fwjkgpasof/tv8bucuk/tv8bucuk_1080p.m3u8"
+  ],
+  "Tv Kayseri": [
+   "https://yayin1.canlitv.fun/canlitv/tvkayseri.stream/playlist.m3u8?hash=26d1f57f114e0d675b5baf70abb845a1",
+   "https://yayin1.canlitv.fun/canlitv/tvkayseri.stream/playlist.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435"
+  ],
+  "TV Mainfranken": [
+   "https://stream01.welocal.stream/stream/fhd-tvmainfranken_255661/ngrp:stream_all/playlist.m3u8"
+  ],
+  "Tvnet": [
+   "https://tvnet-live.lg.mncdn.com/tvnet/tvnet/playlist.m3u8",
+   "https://tvnet-live.lg.mncdn.com/tvnet-live/tvnet/playlist.m3u8"
+  ],
+  "TYT Turk": [
+   "https://tytturk-live.ercdn.net/tytturk/tytturk.m3u8",
+   "https://tytturk-live.ercdn.net/tytturk/tytturk_1080p.m3u8",
+   "https://tytturk-live.ercdn.net/tytturk/tytturk_720p.m3u8",
+   "https://tytturk-live.ercdn.net/tytturk/tytturk_360p.m3u8"
+  ],
+  "Urfa Natik TV": [
+   "https://live.artidijitalmedya.com/artidijital_urfanatiktv/urfanatiktv/playlist.m3u8",
+   "https://live.artidijitalmedya.com/artidijital_urfanatiktv/urfanatiktv/chunks.m3u8"
+  ],
+  "Van 65 TV": [
+   "https://live.artidijitalmedya.com/artidijital_van65/van65/playlist.m3u8"
+  ],
+  "Vilayet TV": [
+   "https://nl.livekadeh.com/hls2/vilayet.m3u8"
+  ],
+  "World Türk TV": [
+   "https://yayin1.canlitv.fun/canlitv/worldturk.stream/playlist.m3u8?hash=26d1f57f114e0d675b5baf70abb845a1",
+   "https://yayin1.canlitv.fun/canlitv/worldturk.stream/playlist.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435"
+  ],
+  "Xezer Tv": [
+   "https://yayin2.canlitv.fun/live/xezertv.stream/playlist.m3u8?hash=26d1f57f114e0d675b5baf70abb845a1",
+   "https://yayin2.canlitv.fun/live/xezertv.stream/playlist.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435"
+  ],
+  "Yaban TV": [
+   "https://yayin1.canlitv.fun/canlitv/yabantv.stream/playlist.m3u8?hash=26d1f57f114e0d675b5baf70abb845a1",
+   "https://yayin1.canlitv.fun/canlitv/yabantv.stream/playlist.m3u8?hash=69fc369ae1d210e890a574b3fe8b7435"
+  ],
+  "Yaşlık Tv Türkmenistan": [
+   "https://alpha.tv.online.tm/hls/ch002_720/index.m3u8"
+  ],
+  "YOL TV": [
+   "https://live.yoltv.com/hls/stream.m3u8"
+  ],
+  "Zarok TV": [
+   "https://zindikurmanci.zaroktv.com.tr/hls/stream.m3u8",
+   "https://zindikurmanci.zaroktv.com.tr/hls/0/stream.m3u8?cachebust=5ffc8f"
+  ],
+  "Yeşilçam 1": [
+   "https://v2.catcast.tv/content/50735/seg-25826729-v1-a1/index.m3u8"
+  ],
+  "Yeşilçam 2": [
+   "https://v2.catcast.tv/content/50471/seg-25565614-v1-a1/index.m3u8"
+  ],
+  "Kemal Sunal 1": [
+   "https://v2.catcast.tv/content/50433/seg-25528538-v1-a1/index.m3u8"
+  ],
+  "Kemal Sunal 2": [
+   "https://v2.catcast.tv/content/50432/seg-25549469-v1-a1/index.m3u8"
+  ],
+  "Kemal Sunal 3": [
+   "https://v2.catcast.tv/content/50563/seg-25665470-v1-a1/index.m3u8"
+  ],
+  "Şener Şen 1": [
+   "https://v2.catcast.tv/content/50564/seg-25665421-v1-a1/index.m3u8"
+  ],
+  "Fix Cinema Yeşilçam": [
+   "https://ysahwcw3awufuoc.fu8oefd4v2dvlmaarur6crfp.com/sunshine/5_rR1t42FecgjMS4n3ExnJLidTNDuitUDtkc2udWV2xmkFMVbt_GsiFw0H0-0e4wM-pNdEEIeWhr9J0SLrKjj4xU7jWOsXoCS21guy_0-w3s1Ju5u3ngHZe-GYSqvto-7MSRRinrADYt-Ox4cs-lSdoiGKKw8qyN6lC1-5-YrSAmrAMc6PhEnI70yDfm6wghjLaoFe6uf4-NNSuMuD2p1iDj_xvFGcxdeusjTLJWGCxkmEI0ins1bw_NYmqBpDl1/hls/index.m3u8"
+  ],
+  "Fix Cinema Yerli": [
+   "https://dh1d0x4vhplnwwy.fu8oefd4v2dvlmaarur6crfp.com/sunshine/dP6ekwA_nOmazjZU3SOL0pMPSssHc1SxEWDvZSS3LpLiuNQf6mOXt-sQx1t6SJ72oroufu186gEZpxjrK3K4VpFukdnukKLMFcr75cjRUdCxX4Hq4Doa2bvcnqt3nRDrCNis7mTaS5uZHKvYZz7CQCcy77w_qq0YidZpMgY9YQnMQq2JZft_ZQM4x4I7dPib_Pt_Te66Sxv02RR9MFIT6dW7nQk-VR1gEkpZEKKbrIewY111FLr9TVrPhrsT6_aZ/hls/index.m3u8"
+  ],
+  "TJK 2 TV": [
+   "https://tjktv-live.tjk.org/tjktv2/tjktv2_1080p.m3u8"
+  ],
+  "TRT Genç": [
+   "https://tv-trtgenc.medya.trt.com.tr/master.m3u8"
+  ],
+  "Tarım TV": [
+   "https://content.tvkur.com/l/c7e1da7mm25p552d9u9g/index-1080p.m3u8"
+  ],
+  "Power Hits TV": [
+   "https://livetv.powerapp.com.tr/powerTV/powerhd.smil/playlists.m3u8"
+  ],
+  "Fashion One TV": [
+   "https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e2ee690051.smil/chunklist_b400000.m3u8"
+  ],
+  "Number One Türk": [
+   "https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e187770143.smil/chunklist_b400000.m3u8"
+  ],
+  "MyCamTV MILF": [
+   "https://live.mycamtv.com/milf.m3u8"
+  ],
+  "MyCamTV Mature": [
+   "https://live.mycamtv.com/bigtits.m3u8"
+  ],
+  "MyCamTV Arab Girls": [
+   "https://live.mycamtv.com/arab.m3u8"
+  ],
+  "MyCamTV Asian Girls": [
+   "https://live.mycamtv.com/asian.m3u8"
+  ],
+  "MyCamTV Ebony Girls": [
+   "https://live.mycamtv.com/ebony.m3u8"
+  ],
+  "MyCamTV Brunette Girls": [
+   "https://live.mycamtv.com/brunette.m3u8"
+  ],
+  "MyCamTV Latina Girls": [
+   "https://live.mycamtv.com/latina.m3u8"
+  ],
+  "MyCamTV Blonde Girls": [
+   "https://live.mycamtv.com/blonde.m3u8"
+  ],
+  "MyCamTV Anal": [
+   "https://live.mycamtv.com/anal.m3u8"
+  ],
+  "MyCamTV White Girls": [
+   "https://live.mycamtv.com/white.m3u8"
+  ],
+  "MyCamTV Big Ass Girls": [
+   "https://live.mycamtv.com/bigass.m3u8"
+  ],
+  "MyCamTV Girls Squirt": [
+   "https://live.mycamtv.com/squirt.m3u8"
+  ],
+  "MyCamTV Medium Girls": [
+   "https://live.mycamtv.com/medium.m3u8"
+  ],
+  "MyCamTV Skinny Girls": [
+   "https://live.mycamtv.com/skinny.m3u8"
+  ],
+  "AdultIPTV.net MILF": [
+   "https://cdn.adultiptv.net/milf.m3u8"
+  ],
+  "MyCamTV Blowjob": [
+   "https://live.mycamtv.com/blowjob.m3u8"
+  ],
+  "AdultIPTV.net Big Tits": [
+   "https://cdn.adultiptv.net/bigtits.m3u8"
+  ],
+  "AdultIPTV.net Live Cams": [
+   "https://cdn.adultiptv.net/livecams.m3u8"
+  ],
+  "AdultIPTV.net Big Dick": [
+   "https://cdn.adultiptv.net/bigdick.m3u8"
+  ],
+  "AdultIPTV.net Pornstar": [
+   "https://cdn.adultiptv.net/pornstar.m3u8"
+  ],
+  "AdultIPTV.net Fetish": [
+   "https://cdn.adultiptv.net/fetish.m3u8"
+  ],
+  "AdultIPTV.net Interracial": [
+   "https://cdn.adultiptv.net/interracial.m3u8"
+  ],
+  "AdultIPTV.net Big Ass": [
+   "https://cdn.adultiptv.net/bigass.m3u8"
+  ],
+  "AdultIPTV.net Latina": [
+   "https://cdn.adultiptv.net/latina.m3u8"
+  ],
+  "AdultIPTV.net POV": [
+   "https://cdn.adultiptv.net/pov.m3u8"
+  ],
+  "AdultIPTV.net Hardcore": [
+   "https://cdn.adultiptv.net/hardcore.m3u8"
+  ],
+  "AdultIPTV.net Blowjob": [
+   "https://cdn.adultiptv.net/blowjob.m3u8"
+  ],
+  "AdultIPTV.net Cuckold": [
+   "https://cdn.adultiptv.net/cuckold.m3u8"
+  ],
+  "AdultIPTV.net Threesome": [
+   "https://cdn.adultiptv.net/threesome.m3u8"
+  ],
+  "AdultIPTV.net Russian": [
+   "https://cdn.adultiptv.net/russian.m3u8"
+  ],
+  "AdultIPTV.net Lesbian": [
+   "https://cdn.adultiptv.net/lesbian.m3u8"
+  ],
+  "AdultIPTV.net Rough": [
+   "https://cdn.adultiptv.net/rough.m3u8"
+  ],
+  "AdultIPTV.net Gangbang": [
+   "https://cdn.adultiptv.net/gangbang.m3u8"
+  ],
+  "AdultIPTV.net Anal": [
+   "https://cdn.adultiptv.net/anal.m3u8"
+  ],
+  "AdultIPTV.net Compilation": [
+   "https://cdn.adultiptv.net/compilation.m3u8"
+  ],
+  "AdultIPTV.net Brunette": [
+   "https://cdn.adultiptv.net/brunette.m3u8"
+  ],
+  "AdultIPTV.net Blonde": [
+   "https://cdn.adultiptv.net/blonde.m3u8"
+  ],
+  "AdultIPTV.net Gay": [
+   "https://cdn.adultiptv.net/gay.m3u8"
+  ],
+  "AdultIPTV.net Asian": [
+   "https://cdn.adultiptv.net/asian.m3u8"
+  ],
+  "SDM TV": [
+   "https://host.onlineradyotv.net:8081/sdmtv/tracks-v1a1/mono.m3u8"
+  ],
+  "Begen TV": [
+   "https://ip44.radyotelekomtv.com:3958/stream/play.m3u8"
+  ]
+ }
+}
