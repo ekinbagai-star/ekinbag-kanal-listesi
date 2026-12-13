@@ -1,0 +1,191 @@
+{
+ "note": "Uygulama kanal adi -> xmltv kimlikleri (iptv-org). epg_olustur.py kullanir.",
+ "channels": {
+  "NTV (Turkiye)": [
+   "NTV.tr"
+  ],
+  "Power TV": [
+   "PowerTV.tr"
+  ],
+  "ATV": [
+   "ATV.tr"
+  ],
+  "Cartoon Network": [
+   "CartoonNetwork.tr"
+  ],
+  "DMAX": [
+   "DMAX.tr"
+  ],
+  "TV8": [
+   "TV8.tr"
+  ],
+  "CGTN Documentary": [
+   "CGTNDocumentary.cn"
+  ],
+  "TV 4": [
+   "TV4.tr"
+  ],
+  "BRT 1": [
+   "BRT1.cy"
+  ],
+  "A2TV": [
+   "A2TV.tr"
+  ],
+  "A Haber": [
+   "AHaber.tr"
+  ],
+  "A Spor": [
+   "ASpor.tr"
+  ],
+  "Beyaz TV": [
+   "BeyazTV.tr"
+  ],
+  "Bloomberg HT": [
+   "BloombergHT.tr"
+  ],
+  "Çiftçi Tv": [
+   "CiftciTV.tr"
+  ],
+  "CNBC-e": [
+   "CNBCe.tr"
+  ],
+  "CNN Türk": [
+   "CNNTurk.tr"
+  ],
+  "Dream Turk": [
+   "DreamTurk.tr"
+  ],
+  "EKOTÜRK": [
+   "Ekoturk.tr"
+  ],
+  "Euro D": [
+   "EuroD.tr"
+  ],
+  "FB TV": [
+   "FBTV.tr"
+  ],
+  "Flash Haber TV": [
+   "FlashHaberTV.tr"
+  ],
+  "GZT": [
+   "GZT.tr"
+  ],
+  "Haber Global [Not 24/7]": [
+   "HaberGlobal.tr"
+  ],
+  "Halk TV": [
+   "HalkTV.tr"
+  ],
+  "HTSpor TV": [
+   "HTSporTV.tr"
+  ],
+  "Kanal 7": [
+   "Kanal7.tr"
+  ],
+  "Kanal 23": [
+   "Kanal23.tr"
+  ],
+  "Kanal 26": [
+   "Kanal26.tr"
+  ],
+  "Kanal 33": [
+   "Kanal33.tr"
+  ],
+  "Kanal D": [
+   "KanalD.tr"
+  ],
+  "Kanal V": [
+   "KanalV.tr"
+  ],
+  "KRT": [
+   "KRT.tr"
+  ],
+  "Minika Cocuk": [
+   "MinikaCocuk.tr"
+  ],
+  "Minika Go": [
+   "MinikaGo.tr"
+  ],
+  "Number 1 Damar": [
+   "Number1Damar.tr"
+  ],
+  "Number 1 TV": [
+   "Number1TV.tr"
+  ],
+  "PowerTurk TV": [
+   "PowerTurkTV.tr"
+  ],
+  "Sozcu TV": [
+   "SozcuTV.tr"
+  ],
+  "Spacetoon Turkey [Not 24/7]": [
+   "SpacetoonTurkey.tr"
+  ],
+  "Star TV": [
+   "StarTV.tr"
+  ],
+  "TGRT Haber": [
+   "TGRTHaber.tr"
+  ],
+  "Tivi 6": [
+   "Tivi6.tr"
+  ],
+  "TRT 1": [
+   "TRT1.tr"
+  ],
+  "TRT 2": [
+   "TRT2.tr"
+  ],
+  "TRT Arabi": [
+   "TRTArabi.tr"
+  ],
+  "TRT Avaz": [
+   "TRTAvaz.tr"
+  ],
+  "TRT Belgesel": [
+   "TRTBelgesel.tr"
+  ],
+  "TRT Cocuk": [
+   "TRTCocuk.tr"
+  ],
+  "TRT Haber": [
+   "TRTHaber.tr"
+  ],
+  "TRT Kurdi": [
+   "TRTKurdi.tr"
+  ],
+  "TRT Muzik": [
+   "TRTMuzik.tr"
+  ],
+  "TRT Spor": [
+   "TRTSpor.tr"
+  ],
+  "TRT Spor Yıldız": [
+   "TRTSporYildiz.tr"
+  ],
+  "TRT Turk": [
+   "TRTTurk.tr"
+  ],
+  "TRT World": [
+   "TRTWorld.tr"
+  ],
+  "Tvnet": [
+   "TVNET.tr"
+  ],
+  "Show TV": [
+   "ShowTV.tr"
+  ],
+  "A Para": [
+   "APara.tr"
+  ],
+  "360 [Not 24/7]": [
+   "360.tr"
+  ],
+  "24 TV": [
+   "24TV.tr"
+  ],
+  "Az TV": [
+   "AzTV.az"
+  ]
+ }
+}
