@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-13",
+ "updated": "2026-12-20",
  "channels": {
   "360 [Not 24/7]": [
    "https://cdn-evacoder-tv.facecast.io/evacoder_hls_hi/CkxfR1xNUAJwTgtXTBZTAJli/index.m3u8",
@@ -11,6 +11,9 @@
   ],
   "Alanya Posta TV": [
    "https://api-tv3.yayin.com.tr/postatv/postatv/playlist.m3u8"
+  ],
+  "Altas TV": [
+   "https://edge.taksimbilisim.com/altastv/bant1/playlist.m3u8"
   ],
   "As Tv": [
    "https://s2.netstreaming.eu/astv.m3u8"
@@ -39,7 +42,8 @@
    "https://rtmp.baku.tv/hls/bakutv_1080p.m3u8"
   ],
   "Bloomberg HT": [
-   "https://ciner-live.daioncdn.net/bloomberght/bloomberght.m3u8"
+   "https://ciner-live.daioncdn.net/bloomberght/bloomberght.m3u8",
+   "https://ciner.daioncdn.net/bloomberght/bloomberght.m3u8?app=web"
   ],
   "BRT 1": [
    "https://edge.kuzeykibrissmart.tv/brt1hd/bant1/chunks.m3u8"
@@ -68,8 +72,17 @@
    "https://cloudfront44.lexanetwork.com:1344/relay44_1/HDE040.sdp/playlist.m3u8",
    "https://a-cdn.klowdtv.com/live2/estv_720p/playlist.m3u8"
   ],
+  "Etv Manisa": [
+   "https://edge.taksimbilisim.com/manisaetv/bant1/playlist.m3u8"
+  ],
+  "Guneydogu TV": [
+   "https://edge.taksimbilisim.com/gtv/bant1/playlist.m3u8"
+  ],
   "İmedi Tv": [
    "https://tv.cdn.xsg.ge/imedihd/index.m3u8"
+  ],
+  "Icel TV": [
+   "https://edge.taksimbilisim.com/iceltv/bant1/playlist.m3u8"
   ],
   "India Today": [
    "https://d2lk5u59tns74c.cloudfront.net/out/v1/d4435039c7d1433d9b9d0b6cdc9dd4ff/index.m3u8",
@@ -81,6 +94,9 @@
    "https://waw2.artiyerelmedya.net/kanal3/bant1/playlist.m3u8",
    "https://live.artidijitalmedya.com/artidijital_kanal3/kanal3guncel/playlist.m3u8"
   ],
+  "Kanal 32": [
+   "https://edge.taksimbilisim.com/kanal32/bant1/playlist.m3u8"
+  ],
   "Kanal 7": [
    "https://kanal7.blutv.com/blutv_kanal7_live/live.m3u8"
   ],
@@ -91,13 +107,20 @@
    "https://live.artidijitalmedya.com/artidijital_kentturktv/kentturktv/playlist.m3u8",
    "https://live.artidijitalmedya.com/artidijital_38kenttv/38kenttv/playlist.m3u8"
   ],
+  "Kral Pop TV": [
+   "https://dogus.daioncdn.net/kralpoptv/kralpoptv.m3u8?app=kralpoptv_web"
+  ],
   "Life Tv": [
    "https://lifetv.bitflip.ee/live/stream1.m3u8",
    "https://lifetv.livebox.co.in/lifetvhls/lifetv.m3u8",
    "https://lifetv.mpks.sk/s.m3u8"
   ],
+  "Line TV": [
+   "https://edge.taksimbilisim.com/linetv/bant1/playlist.m3u8"
+  ],
   "MTurk TV": [
-   "https://edge1.socialsmart.tv/muglaturk/bant1/playlist.m3u8"
+   "https://edge1.socialsmart.tv/muglaturk/bant1/playlist.m3u8",
+   "https://edge.taksimbilisim.com/muglaturk/bant1/playlist.m3u8"
   ],
   "Niederbayern TV": [
    "https://stream03.welocal.stream/stream/sat-nby/ngrp:sat-nby.stream_all/index.m3u8"
@@ -166,7 +189,8 @@
    "https://telecast.srthub.net/hls/20850e6a-19a8-df31-6690-7e8af2cdf531/streams/v3/play.m3u8",
    "https://d25tgymtnqzu8s.cloudfront.net/smil:tv1/playlist.m3u8?id=1",
    "https://netstreaming.eu/tv1.m3u8",
-   "https://live.tv1.rw/index.m3u8"
+   "https://live.tv1.rw/index.m3u8",
+   "https://edge.taksimbilisim.com/tv1/bant1/playlist.m3u8"
   ],
   "TV 100": [
    "https://gwebstream.net/hls/master.m3u8",
@@ -179,7 +203,8 @@
    "https://canli.tv42.com.tr/memfs/d936e417-c4bd-4d42-89a2-02f289892d1d.m3u8"
   ],
   "TV 52": [
-   "https://edge1.socialsmart.tv/tv52/bant1/playlist.m3u8"
+   "https://edge1.socialsmart.tv/tv52/bant1/playlist.m3u8",
+   "https://edge.taksimbilisim.com/tv52/bant1/playlist.m3u8"
   ],
   "TV8": [
    "https://cdn4.skygo.mn/live/disk1/TV8HD/HLSv3-FTA/TV8HD.m3u8",
